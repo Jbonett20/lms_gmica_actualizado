@@ -1,0 +1,151 @@
+td {
+    text-align: center !important;
+
+}
+
+#TableCurso_filter label {
+    text-align: center;
+}
+
+.sorting {
+    text-align: center !important;
+}
+/* Eliminar padding extra en el contenedor Select2 */
+.select2-container {
+padding: 0 !important; /* Elimina padding */
+margin: 0 !important;  /* Elimina márgenes */
+}
+
+/* Estilos para el cuadro de selección */
+.select2-choice {
+padding: 5px 10px !important; /* Ajusta el padding del cuadro de selección */
+font-size: 14px; /* Ajusta el tamaño de la fuente si es necesario */
+}
+
+/* Ajustar el select2-input (la caja de búsqueda interna) */
+.select2-input {
+padding: 5px 10px !important; /* Ajusta el padding interno */
+font-size: 14px; /* Ajusta el tamaño de la fuente si es necesario */
+}
+
+/* Eliminar espacio extra en el contenedor de los resultados del select */
+.select2-drop {
+padding: 0 !important; /* Eliminar padding extra en los resultados */
+}
+
+/* Ajuste general en el contenedor select2 para mantenerlo alineado */
+.select2-container .select2-choices {
+padding: 0 !important;
+margin: 0 !important;
+}
+
+/* Ajuste en el contenedor de los elementos seleccionados dentro de Select2 */
+.select2-selection {
+border-radius: 0; /* Si deseas bordes cuadrados */
+padding: 0 !important; /* Elimina padding extra */
+}
+
+/* Asegúrate de que el tamaño del select sea correcto */
+.select2-container--default .select2-selection--single {
+height: auto; /* Ajusta la altura */
+}
+
+/* Opcional: Si deseas ajustar la altura de los selects dentro del modal */
+.modal-body .select2-container {
+height: auto !important;
+}
+
+input[type="search"] {
+    margin-bottom: 10px !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+    border-radius: 4px;
+}
+
+#TableCurso_wrapper {
+    padding: 5px !important;
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.1), 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+    border-radius: 4px;
+}
+
+#TableCurso {
+    background-color: #808080 !important;
+}
+
+#TableCurso thead th {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+    position: sticky;
+    /* Cabecera fija */
+    top: 0;
+    z-index: 2;
+    background-color: #808080;
+    /* Fondo persistente para sticky */
+}
+
+#TableCurso th {
+
+    color: #ffffff;
+}
+
+#searchinput {
+    text-align: center;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #343a40;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+body {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    min-height: 100vh;
+}
+
+#searchinput {
+    border-radius: 5px;
+    font-size: small;
+    color: #808080;
+
+}
+.modal-dialog {
+    margin-top: 10%;
+    max-width: 50%; 
+    width: auto;
+}
+.modal-header .btn-close {
+    font-size: 1.5rem; /* Ajusta el tamaño */
+    color: #000; /* Color negro para la X */
+    opacity: 1; /* Asegúrate de que la opacidad no esté en 0 */
+    background: transparent;
+    
+}
+
+/* Mejorar la visibilidad del modal */
+.modal-content {
+    padding: 20px;
+}
+
+.table-responsive {
+    overflow-x: auto; 
+}
+/* Ajustar el tamaño de los campos de búsqueda en función del tamaño de la pantalla */
+@media (max-width: 768px) {
+    #TableCurso thead input {
+        width: 100%;
+        /* Los input ocupan todo el ancho en pantallas pequeñas */
+    }
+}
+
+@media (min-width: 769px) {
+    #TableCurso thead input {
+        width: 100%;
+        /* Los input ocupan el 80% del ancho en pantallas grandes */
+    }
+}

@@ -1,0 +1,32 @@
+[09-Oct-2018 15:44:30 America/New_York] PHP Warning:  mysql_connect(): Access denied for user 'root'@'localhost' (using password: NO) in /home/luduscolo/public_html/logistic/socket/clases/conect.php on line 28
+[09-Oct-2018 15:44:30 America/New_York] PHP Warning:  mysql_query(): Access denied for user ''@'localhost' (using password: NO) in /home/luduscolo/public_html/logistic/socket/clases/conect.php on line 29
+[09-Oct-2018 15:44:30 America/New_York] PHP Warning:  mysql_query(): A link to the server could not be established in /home/luduscolo/public_html/logistic/socket/clases/conect.php on line 29
+[09-Oct-2018 15:44:30 America/New_York] PHP Warning:  mysql_select_db() expects parameter 2 to be resource, boolean given in /home/luduscolo/public_html/logistic/socket/clases/conect.php on line 30
+[09-Oct-2018 15:44:30 America/New_York] PHP Warning:  mysql_query(): Access denied for user ''@'localhost' (using password: NO) in /home/luduscolo/public_html/logistic/socket/index.php on line 3
+[09-Oct-2018 15:44:30 America/New_York] PHP Warning:  mysql_query(): A link to the server could not be established in /home/luduscolo/public_html/logistic/socket/index.php on line 3
+[09-Oct-2018 15:44:30 America/New_York] PHP Warning:  mysql_query(): Access denied for user ''@'localhost' (using password: NO) in /home/luduscolo/public_html/logistic/socket/index.php on line 4
+[09-Oct-2018 15:44:30 America/New_York] PHP Warning:  mysql_query(): A link to the server could not be established in /home/luduscolo/public_html/logistic/socket/index.php on line 4
+[09-Oct-2018 15:44:30 America/New_York] PHP Warning:  mysql_query(): Access denied for user ''@'localhost' (using password: NO) in /home/luduscolo/public_html/logistic/socket/index.php on line 5
+[09-Oct-2018 15:44:30 America/New_York] PHP Warning:  mysql_query(): A link to the server could not be established in /home/luduscolo/public_html/logistic/socket/index.php on line 5
+[09-Oct-2018 15:44:30 America/New_York] PHP Warning:  mysql_query(): Access denied for user ''@'localhost' (using password: NO) in /home/luduscolo/public_html/logistic/socket/index.php on line 6
+[09-Oct-2018 15:44:30 America/New_York] PHP Warning:  mysql_query(): A link to the server could not be established in /home/luduscolo/public_html/logistic/socket/index.php on line 6
+[09-Oct-2018 15:44:30 America/New_York] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/luduscolo/public_html/logistic/socket/index.php on line 20
+[09-Oct-2018 15:44:30 America/New_York] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/luduscolo/public_html/logistic/socket/index.php on line 22
+[09-Oct-2018 15:44:30 America/New_York] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/luduscolo/public_html/logistic/socket/index.php on line 24
+[09-Oct-2018 15:44:30 America/New_York] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/luduscolo/public_html/logistic/socket/index.php on line 26
+[09-Oct-2018 15:49:50 America/New_York] PHP Warning:  mysql_connect(): Access denied for user 'root'@'localhost' (using password: NO) in /home/luduscolo/public_html/logistic/socket/clases/conect.php on line 28
+[09-Oct-2018 15:49:50 America/New_York] PHP Warning:  mysql_query(): Access denied for user ''@'localhost' (using password: NO) in /home/luduscolo/public_html/logistic/socket/clases/conect.php on line 29
+[09-Oct-2018 15:49:50 America/New_York] PHP Warning:  mysql_query(): A link to the server could not be established in /home/luduscolo/public_html/logistic/socket/clases/conect.php on line 29
+[09-Oct-2018 15:49:50 America/New_York] PHP Warning:  mysql_select_db() expects parameter 2 to be resource, boolean given in /home/luduscolo/public_html/logistic/socket/clases/conect.php on line 30
+[09-Oct-2018 15:49:50 America/New_York] PHP Warning:  mysql_query(): Access denied for user ''@'localhost' (using password: NO) in /home/luduscolo/public_html/logistic/socket/index.php on line 3
+[09-Oct-2018 15:49:50 America/New_York] PHP Warning:  mysql_query(): A link to the server could not be established in /home/luduscolo/public_html/logistic/socket/index.php on line 3
+[09-Oct-2018 15:49:50 America/New_York] PHP Warning:  mysql_query(): Access denied for user ''@'localhost' (using password: NO) in /home/luduscolo/public_html/logistic/socket/index.php on line 4
+[09-Oct-2018 15:49:50 America/New_York] PHP Warning:  mysql_query(): A link to the server could not be established in /home/luduscolo/public_html/logistic/socket/index.php on line 4
+[09-Oct-2018 15:49:50 America/New_York] PHP Warning:  mysql_query(): Access denied for user ''@'localhost' (using password: NO) in /home/luduscolo/public_html/logistic/socket/index.php on line 5
+[09-Oct-2018 15:49:50 America/New_York] PHP Warning:  mysql_query(): A link to the server could not be established in /home/luduscolo/public_html/logistic/socket/index.php on line 5
+[09-Oct-2018 15:49:50 America/New_York] PHP Warning:  mysql_query(): Access denied for user ''@'localhost' (using password: NO) in /home/luduscolo/public_html/logistic/socket/index.php on line 6
+[09-Oct-2018 15:49:50 America/New_York] PHP Warning:  mysql_query(): A link to the server could not be established in /home/luduscolo/public_html/logistic/socket/index.php on line 6
+[09-Oct-2018 15:49:50 America/New_York] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/luduscolo/public_html/logistic/socket/index.php on line 20
+[09-Oct-2018 15:49:50 America/New_York] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/luduscolo/public_html/logistic/socket/index.php on line 22
+[09-Oct-2018 15:49:50 America/New_York] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/luduscolo/public_html/logistic/socket/index.php on line 24
+[09-Oct-2018 15:49:50 America/New_York] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/luduscolo/public_html/logistic/socket/index.php on line 26

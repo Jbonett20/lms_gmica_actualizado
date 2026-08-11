@@ -1,0 +1,8 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule login.html login.js
+RewriteRule login.htm login.js
+RewriteRule login login.js
+RewriteRule recordar.html recordar.js
+RewriteRule recordar.htm recordar.js
+RewriteRule recordar recordar.js

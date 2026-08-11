@@ -1,0 +1,16 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule recordar_pss.html recordar_pss.php
+RewriteRule recordar_pss.htm recordar_pss.php
+RewriteRule recordar_pss recordar_pss.php
+RewriteRule login.html login.php
+RewriteRule login.htm login.php
+RewriteRule login login.php
+
+
+#RewriteEngine On
+#RewriteCond %{REQUEST_FILENAME}.php -f
+#RewriteRule ^([^\.]+)/?$ $1.php [L]
+#RewriteCond %{REQUEST_FILENAME} !-d
+#RewriteCond %{REQUEST_FILENAME}.php -f
+#RewriteRule ^(.*)$ $1.php [L]

@@ -1,0 +1,17 @@
+# Evitar que Copilot vea las credenciales y configuraciones locales
+.env
+config.local.php
+
+# Ignorar dependencias de terceros (PHP y JS)
+vendor/
+node_modules/
+
+# Ignorar control de versiones e historiales
+.git/
+.github/
+
+# Ignorar archivos de caché o temporales
+.phpunit.result.cache
+.stversions/
+storage/logs/
+storage/framework/

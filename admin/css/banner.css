@@ -1,0 +1,101 @@
+
+#banner-home {
+    display: inline-flex !important;
+}
+
+.navbar.main .topnav>li>a>i:hover {
+    color: blue !important;
+}
+
+.navbar.main .topnav>li:hover:is(.active)>a.glyphicons i:before {
+    color: blue !important;
+}
+
+
+element.style {
+    display: inline-block;
+}
+
+deny {
+    background-color: #afa4a5 importam;
+}
+
+.pagination {
+    text-align: center;
+}
+
+.pagination-btn {
+    padding: 8px 12px;
+    margin: 0 4px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #333;
+}
+
+.pagination-btn:hover {
+    background-color: #e0e0e0;
+}
+
+.pagination-btn.active {
+    background-color: #4CAF50;
+    color: white;
+}
+.modal {
+position: fixed; 
+top: 0;
+left: 0;
+width: 100%; 
+height: 100%; 
+background-color: rgba(0, 0, 0, 0.5);
+justify-content: center; 
+align-items: center; 
+}
+
+.modal-dialog {
+width: 90%; 
+max-width: 800px; 
+margin: auto; 
+}
+
+.modal-content {
+background-color: #fff; 
+border-radius: 5px; 
+overflow: hidden;
+}
+
+.modal-header {
+padding: 10px; 
+border-bottom: 1px solid #ddd; 
+}
+
+.modal-body {
+padding: 10px; 
+}
+
+.responsive-image,
+.responsive-video {
+width: 100%; 
+height: auto; 
+}
+
+.modal-footer {
+padding: 10px; 
+border-top: 1px solid #ddd; 
+display: flex; 
+justify-content:flex-end; 
+}
+
+.btn {
+padding: 10px 15px; 
+border: none; 
+border-radius: 3px; 
+cursor: pointer; 
+}
+
+
+.btn-secondary {
+background-color: #6c757d; 
+color: white; 
+}

@@ -1,0 +1,81 @@
+/* estilos para las card pais.php*/
+.card {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    overflow: hidden;    
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #f9f9f9;
+    display: inline-block;
+    margin-right: 8px;
+  }
+  
+  .menu-toggle {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+  }
+  
+  .card-content {
+    padding: 20px;
+  }
+  .card h2 {
+
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  
+  .card p {
+    font-size: 16px;
+  }
+ /* estilos ajuste modal detalle tabla */
+ .tabla {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.tabla th, .tabla td {
+  width: 25%;
+  /* Ajusta el valor de width según tus necesidades */
+}
+
+/* estilo para las card salon.php sombreado h3 */
+.card-title {
+  background-color: #fff;
+  padding: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  padding: 10px;
+  /* transform: perspective(500px) rotateX(20deg); */
+}
+/* Ejemplo de estilos para los botones del acordeón */
+.accordion-button {
+  background-color: #f6f2f0f2;
+  color: #fff;
+  border: 1px solid #0b0c0c;
+  border-radius: 5px;
+  padding: 10px;
+  transition: background-color 0.3s ease, color 0.3s ease, border 0.3s ease; 
+}
+/* Ejemplo de estilos para el acordeón */
+.accordion {
+  margin: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.accordion-item {
+  border-bottom: 1px solid #ddd;
+}
+
+.accordion-body {
+  padding: 15px;
+  background-color: #f9f7f7;
+}
+button{
+  background-color: #f9f7f7;
+}
+
